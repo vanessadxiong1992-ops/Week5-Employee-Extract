@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "EmployeeTableExtract", "EmployeeTableExtract.dtproj", "{F872F098-5424-B47D-7694-59E8F4FD4854}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F872F098-5424-B47D-7694-59E8F4FD4854}.Development|Default.ActiveCfg = Development
+		{F872F098-5424-B47D-7694-59E8F4FD4854}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C141FC43-363C-4FF0-8511-D28833A9CF02}
+	EndGlobalSection
+EndGlobal
